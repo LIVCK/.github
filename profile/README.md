@@ -85,7 +85,7 @@ The honest entry point: if your compliance people say "nothing leaves the buildi
 
 Checks from several independent locations, tighter intervals, server agents reporting from inside your hosts, backups and updates handled for you.
 
-The free plan covers 20 services without a credit card; access runs through the waitlist for now.
+The free plan covers 10 services without a credit card.
 
 `livck.cloud` · [Join the cloud →](https://app.livck.cloud/register)
 
